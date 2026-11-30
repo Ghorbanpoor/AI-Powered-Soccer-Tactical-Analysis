@@ -1,0 +1,13 @@
+{
+  "name": "Nassaji AI Football Analytics",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": {
+      "label": "Persian Football Analytics App",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "pip install --upgrade pip && pip install -r requirements.txt",
+  "postStartCommand": "streamlit run app.py --server.address 0.0.0.0 --server.port 8501"
+}

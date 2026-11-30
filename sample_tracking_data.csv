@@ -1,0 +1,6 @@
+﻿shot_id,player_name,team_name,x,y,is_goalkeeper
+shot-001,بازیکن نمونه ۱,هم‌تیمی,92,38,false
+shot-001,بازیکن نمونه ۲,هم‌تیمی,85,47,false
+shot-001,بازیکن نمونه ۳,حریف,105,34,false
+shot-001,بازیکن نمونه ۴,حریف,99,51,false
+shot-001,دروازه‌بان نمونه,حریف,115,40,true
